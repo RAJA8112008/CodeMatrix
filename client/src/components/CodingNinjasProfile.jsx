@@ -10,6 +10,8 @@ const CodingNinjasProfile = ({ userData }) => {
     return [obj];
   };
 
+
+  
   return (
     <motion.div 
       initial={{ opacity: 0, y: 20 }}

@@ -103,6 +103,7 @@ const CodingNinjasProfile = ({ userData }) => {
                   {userData.stats.map((stat) => (
                     <Bar key={stat.name} dataKey={stat.name} fill={stat.color} radius={[4, 4, 0, 0]} />
                   ))}
+                  
                 </BarChart>
               </ResponsiveContainer>
             </div>
